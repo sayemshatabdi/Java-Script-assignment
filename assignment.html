@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cocktail Shop</title>
+  <link rel="stylesheet" href="assignment.css" />
+</head>
+<body>
+  <div class="main-container">
+    <!-- Left: Drinks -->
+    <div style="width: 60%; text-align: center;">
+      <div class="search-bar">
+        <input type="text" id="search-input" placeholder="Search drinks by name...">
+        <button onclick="searchDrinks()">Search</button>
+      </div>
+      <hr>
+      <div id="product-container" class="product-container"></div>
+    </div>
+
+    <!-- Right: Cart -->
+    <div class="cart-container">
+      <h4>This is cart <span id="count">0</span></h4>
+      <hr>
+      <div id="cart-main-container" class="cart-main-container"></div>
+      <hr>
+      <h3>TOTAL: <span id="total">0</span></h3>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="assignment.js"></script>
+</body>
+</html>
